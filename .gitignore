@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+proxies.txt
+proxies_live.txt
+combo.txt
+contabo_hits.txt
+*.log
+.idea/
+.vscode/
+.DS_Store
